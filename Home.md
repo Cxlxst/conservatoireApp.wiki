@@ -1,4 +1,4 @@
-## Application intranet de gestion de compte et de cours
+## Application intranet permettant la gestion de compte et cours
 
 
 ### Contexte
